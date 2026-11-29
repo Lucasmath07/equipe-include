@@ -15,6 +15,13 @@ Cada integrante adiciona a sua própria seção abaixo.
 
 ---
 
+## 🙋 Ana Lima
+
+- **Nome:** Ana Clara Lima da Silva
+- **Papel na equipe:** Colaborador
+- **Comida preferida:** Hambúrguer
+- **Hobby ou série/jogo favorito:** Ler
+- **GitHub:** [@euanan](https://github.com/euanan)
 
 ---
 
