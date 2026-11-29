@@ -21,6 +21,7 @@ Cada integrante adiciona a sua própria seção abaixo.
 - **Papel na equipe:** dev
 - **Comida preferida:** Pizza
 - **Hobby ou série/jogo favorito:** Estudar história
+  ddddds
 
 ---
 
