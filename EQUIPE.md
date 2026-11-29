@@ -15,14 +15,6 @@ Cada integrante adiciona a sua própria seção abaixo.
 
 ---
 
-## 🙋 Lucas Rocha
-
-- **Nome:** Gustavo Sousa
-- **Papel na equipe:** Líders
-- **Comida preferida:** Churrasco (é sempre um momento feliz com amigos ou familia)
-- **Hobby ou série/jogo favorito:** Estudar história
-- **GitHub:** [@Lucasmath07](https://github.com/Lucasmath07)
-
 ---
 
 ---
