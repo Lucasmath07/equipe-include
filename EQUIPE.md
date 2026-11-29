@@ -15,14 +15,6 @@ Cada integrante adiciona a sua própria seção abaixo.
 
 ---
 
-## 🙋 Gustavo Sousa
-
-- **Nome:** Gustavo Sousa
-- **Papel na equipe:** dev
-- **Comida preferida:** Pizza
-- **Hobby ou série/jogo favorito:** Estudar história
-  ddddds
-
 ---
 
 ---
