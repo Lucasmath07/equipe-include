@@ -16,7 +16,11 @@ Cada integrante adiciona a sua própria seção abaixo.
 
 ---
 
-## hsagdhasd
+## Gustavo Sousa
+
+- **Papel na equipe:** dev
+- **Comida preferida:** Pizza
+- **Hobby ou série/jogo favorito:** Estudar história
 
 ---
 
