@@ -33,6 +33,12 @@ Cada integrante adiciona a sua própria seção abaixo.
 **Hobby ou série/jo favorito: ** O senhor dos anéis
 **github: ** antonionne-coelho
 ---
+## Antonionne Coelho 
+ **Nome:** Antonionne Coelho Paulino
+- **Papel na equipe:** Colaborador
+- **Comida preferida:** Churrasco de carne
+- **Hobby ou série/jogo favorito:** Tocar trompete
+- **GitHub:** https://github.com/antonionne-coelho
 
 ---
 
