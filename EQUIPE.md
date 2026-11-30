@@ -11,13 +11,18 @@ Cada integrante adiciona a sua própria seção abaixo.
 - **Papel na equipe:** Líder
 - **Comida preferida:** Churrasco (é sempre um momento feliz com amigos ou familia)
 - **Hobby ou série/jogo favorito:** Estudar história
+
 - **GitHub:** [@Lucasmath07](https://github.com/Lucasmath07)
 
 ---
 
+## Gustavo Sousa
+
+- **Papel na equipe:** dev
+- **Comida preferida:** Pizza
+- **Hobby ou série/jogo favorito:** Estudar história
 
 ---
-
 
 ---
 
