@@ -22,8 +22,12 @@ Cada integrante adiciona a sua própria seção abaixo.
 ---
 
 
+**Nome: ** Antonionne coelho Paulino
+**Papel na equipe: ** Membro
+**Comida preferida: ** churrasco de carne
+**Hobby ou série/jo favorito: ** O senhor dos anéis
+**github: ** antonionne-coelho
 ---
-
 
 ---
 
