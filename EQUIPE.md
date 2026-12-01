@@ -33,14 +33,6 @@ Cada integrante adiciona a sua própria seção abaixo.
 - **GitHub:** [@euanan](https://github.com/euanan)
 
 ---
-
-
-**Nome: ** Antonionne coelho Paulino
-**Papel na equipe: ** Membro
-**Comida preferida: ** churrasco de carne
-**Hobby ou série/jo favorito: ** O senhor dos anéis
-**github: ** antonionne-coelho
----
 ## Antonionne Coelho 
  **Nome:** Antonionne Coelho Paulino
 - **Papel na equipe:** Colaborador
