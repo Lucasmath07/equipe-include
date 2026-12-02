@@ -54,4 +54,4 @@ docs: adiciona perfil de Fulano
 
 Veja os perfis completos em [`EQUIPE.md`](./EQUIPE.md).
 
-Meu sonho é passar em APOO
+Nós vamos passar em todas as disciplinas! 

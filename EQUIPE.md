@@ -41,4 +41,9 @@ Cada integrante adiciona a sua própria seção abaixo.
 - **GitHub:** https://github.com/antonionne-coelho
 
 ---
-
+## Damião Felipe 
+ **Nome:** Damião Felipe Oliveira de Lima
+- **Papel na equipe:** Colaborador
+- **Comida preferida:** Pastel de queijo
+- **Hobby ou série/jogo favorito:** Escutar música/Ler
+- **GitHub:** https://github.com/Dfelipe262
